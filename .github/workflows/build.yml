@@ -18,12 +18,11 @@ jobs:
         java-version: '17'
         distribution: 'temurin'
 
-    # Этот шаг проверяет, есть ли файл gradlew. Если нет - скачивает и создает его.
+    # Внимание: здесь теперь версия 8.7
     - name: Setup Gradle Wrapper
       run: |
         if [ ! -f "gradlew" ]; then
-          echo "Генерируем Gradle Wrapper..."
-          gradle wrapper --gradle-version 8.5
+          gradle wrapper --gradle-version 8.7
         fi
         chmod +x gradlew
 
